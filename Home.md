@@ -1,1 +1,1 @@
-Welcome to the frivolousStonks wiki!
+Welcome to the Frivolous Stonks Exchange!
